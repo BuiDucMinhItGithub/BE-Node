@@ -1,0 +1,7 @@
+# Ignore package.json to avoid pushing it
+package.json
+
+# Common ignores
+node_modules/
+.env
+.DS_Store
